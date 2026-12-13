@@ -1,0 +1,30 @@
+/* Lantern Tide page shell: the game is one canvas, letterboxed on a
+   deep-water backdrop so the pier scene keeps its 16:9 frame anywhere. */
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(120% 120% at 50% 30%, #1d3a4a 0%, #0d1f2b 70%);
+  display: grid;
+  place-items: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#game {
+  display: block;
+  touch-action: none;
+  cursor: pointer;
+  border-radius: 6px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
